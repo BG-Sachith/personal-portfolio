@@ -131,34 +131,4 @@
 
     window.location.href = mailtoLink; // Opens the default email client with pre-filled content
   });
-
-  $('[id*=btnSend]').click(function () {
-    // alert('message' + $('#name').val());
-    // Email.send({
-    //   Host: 'smtp.gmail.com',
-    //   port: 587,
-    //   Username: 'vajrapani.blog.info@gmail.com',
-    //   Password: 'giixdxgsvhrpphlc',
-    //   To: 'sachith.info2@gmail.com',
-    //   From: 'vajrapani.blog.info@gmail.com',
-    //   Subject: $('#subject').val(),
-    //   Body: 'From : ' + $('#email').val() + ' .' + $('#message').val(),
-    // }).then((message) => alert(message));
-  });
-
-  document.addEventListener("DOMContentLoaded", function () {
-    var typedTextElement = document.querySelector(".typed-text-output");
-    var typedText = document.querySelector(".typed-text").innerText;
-    var i = 0;
-
-    function typeText() {
-      if (i < typedText.length) {
-        typedTextElement.innerHTML += typedText.charAt(i);
-        i++;
-        setTimeout(typeText, 100); // Adjust typing speed here
-      }
-    }
-
-    typeText();
-  });
 })(jQuery);
